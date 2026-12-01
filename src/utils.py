@@ -2,8 +2,7 @@ import random
 
 
 def generate_number() -> int:
-    rng = random.Random(42)
-    return rng.randint(1, 10)
+    return random.randint(1, 3)
 
 
 def classify_status(status: int) -> str:
