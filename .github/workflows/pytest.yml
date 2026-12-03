@@ -26,5 +26,4 @@ jobs:
       - name: Check sources
         run: .venv/bin/python -m compileall -q src/
       - name: Run pytest
-        working-directory: missing-workspace
         run: .venv/bin/python -m pytest tests/ -v
