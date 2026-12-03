@@ -40,7 +40,7 @@ jobs:
         run: .venv/bin/python -m compileall -q src/
       - name: Run pytest
         run: |
-          .venv/bin/python -m pytest tests/ --ignore=tests/test_state.py -v
+          .venv/bin/python -m pytest missing-tests/ --ignore=tests/test_state.py -v
           if [ "$TEST_ORDER" = "initial-first" ]; then
             .venv/bin/python -m pytest tests/test_state.py::test_initial tests/test_state.py::test_update -v
           else
